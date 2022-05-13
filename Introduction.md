@@ -1,3 +1,12 @@
+|Sl.No| Name| Roll.NO| USN| Contact Information|
+|-----|-----|--------|----|--------------------|
+|1|Murugesh Aihole|1257|01fe21bee051|9341901918|
+|2| Sayed Tauqir Ahmed| 1235 |01fe21bee119    |7338122512|
+|3|Shrihari Hampiholi|1220|01fe21bcs204|9448480874|
+|4|Anup Mastiholi|1206|01fe21bcs190|9380772335|
+
+
+
 ## What is biomimicking?
 Let’s say we have a problem to deal with. We perhaps have a lot of ways to address and solve the problem, but Biomimicking is one such unique way to tackle our problem. How? You just have to look in the nature and see if something resembles the problem that you currently have. How does nature solve such problems? Turns out that solving problems in such a way is actually really beneficial. And yeah, we solve our problems in this amazing way.
 
