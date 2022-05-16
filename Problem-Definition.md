@@ -21,3 +21,6 @@ Client is in need of a robot that is inspired by the contents present in the nat
 |15. |Do you require Artificial Intelligence to command the robot through voice?| Not really preferred, but it is a nice add on.| Objective|
 |16. |Do you need the robot to detect objects and change it's path?| Yes.| Objective|
 |17. |Do you want LED's to be installed so that it could be used in dark places?| Yes.| Objective & Function|
+
+#Problem Definition 1.0
+Designing of a Portable, Self-Balancing Robot for an educational purpose, which is built of High Grade ABS, consists of 2 wheels of built of Rubber / Plastic, and weighs less than 1000 grams. The robot is to be controlled preferably by Bluetooth, and voice commands are optional. Minimal battery backup required is 3 hours, the volume of the Robot should not exceed 4800 cubic centimeters, is to be built in 30 days, and the overall cost is not supposed to exceed 5000 INR.
