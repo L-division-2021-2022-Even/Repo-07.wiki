@@ -23,5 +23,5 @@
 |2|Robot should move without getting itself imbalanced.| Programming the arduino, which when combined with motor does the job.| Motors to help balance.|-|
 |3| Robot should detect obstacles and change it's path.| Adding a Proximity sensor | Generating a 3D view of the surroundings via AI mapping.|-|
 |4| The robot should be able to carry a load of <2 kgs.| The base of the robot will be made stiff enough to carry the weight installed on it.| Aluminium | High grade ABS Filament|
-|5|The robot should be accessible by devices.| Bluetooth Module| RC Controller| Wifi Module|
+|5|The robot should be accessible by devices.| Bluetooth Module| RC Controller| Wi-fi Module|
 |6| The robot should be able to move.| Wheels| Belt Conveyor| Chain Conveyor|
