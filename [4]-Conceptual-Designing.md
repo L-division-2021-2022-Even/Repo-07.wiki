@@ -13,3 +13,5 @@
 | | | | 
 |5.| Should be able to move| Robot should have a part that allows it to move in directions commanded to|
 ||| Robot should have a receiver to receive signals|
+| | | | 
+|6.| Should be able to precisely move around| Robot should have motors that precisely help it to move around|
