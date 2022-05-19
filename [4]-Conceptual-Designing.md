@@ -1,4 +1,4 @@
-# Knowing of the Functions needed by the Client
+# Knowing the Functions required by the Client
 |Sl.No| Function from the Client Perspective| Function from the Designer Perspective|
 |-----|-------------------------------------|---------------------------------------|
 |1.| Self-Balancing Property| Robot should stand up and balance itself|
