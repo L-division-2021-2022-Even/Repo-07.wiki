@@ -15,7 +15,7 @@ Client is in need of a robot that showcases and imparts the Balancing feature of
 |9. |How do you need the operation of the robot to be done?| Preferably via Bluetooth through an android phone, or radio controlled.| Constraint & Function|
 |10. |Do you want the electronic equipment to not be visible to the eye?| Yes, there should be no wires visible to the viewers.| Constraint and Objective|
 |11. |Do you need the robot to have one or two wheels?| Two| Constraint|
-|12. |How much load should the robot be able to carry?| Two kilograms excluding itself.| Constraint & Objective|
+|12. |How much load should the robot be able to carry?| One kilograms excluding itself.| Constraint & Objective|
 |13. |What should the quality of the wheels be?| Rubber or Plastic| Constraint|
 |14. |What should the dimensions of the robot be?| It should be <30 cm in height, <20 cm in width. The thickness should be <8 cm.| Constraint|
 |15. |Do you require Artificial Intelligence to command the robot through voice?| Not really preferred, but it is a nice add on.| Objective|
