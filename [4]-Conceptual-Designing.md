@@ -7,7 +7,7 @@
 |2.| Should detect objects nearby | Robot should be able to change it's path depending on obstacles|
 ||| Robot should avoid hitting obstacles|
 | | | | 
-|3.| Should be able to carry a weight of <2 kg| Robot should not get imbalanced when carrying weight|
+|3.| Should be able to carry a weight of <=1 kg| Robot should not get imbalanced when carrying weight|
 | | | | 
 |4.| Should be controllable by devices| Robot should have a remote connection, which can be operated by humans|
 | | | | 
