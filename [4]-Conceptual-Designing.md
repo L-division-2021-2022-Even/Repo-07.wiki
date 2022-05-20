@@ -24,7 +24,17 @@
 
 # Morphological Chart
 ### The morphological chart is a method to generate ideas in an analytical and systematic manner.
-|Sl.No| Function / Subfunction| Means 1| Means 2| Means 3| Means 4|
-|-----|-----------------------|--------|--------|--------|--------|
-|1.|Self-Balancing when disturbed|![GY-521 and MPU-6050](https://static.cytron.io/image/cache/catalog/products/SN-MPU6050/SN-MPU6050-150x150.jpg)|
+|Sl.No| Function / Subfunction| Means 1| Means 2| Means 3| 
+|-----|-----------------------|--------|--------|--------|
+|1.|Self-Balancing when disturbed|GY-521 and MPU 6050 ![GY-521 and MPU-6050](https://static.cytron.io/image/cache/catalog/products/SN-MPU6050/SN-MPU6050-150x150.jpg)| Force Detection Sensor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzpkbNluz5ZFXlqNrOMY-a0RE4KuByi4uNw&usqp=CAU)| 
+||||
+|2.| Movement without imbalance| BO DC Motor ![image](https://user-images.githubusercontent.com/105152886/169509960-f2a3d0b4-d072-4029-915e-42f8bcf120ab.png) | Stepper Motor ![](https://m.media-amazon.com/images/I/61Kt8QZS2PL._SX466_.jpg)| |
+||||
+|3.| Object Detection | IR sensor ![](https://simg.nicepng.com/png/small/772-7727676_ir-sensor-infrared-sensor.png)| Proximity Sensor ![proximity-sensor-250x250](https://user-images.githubusercontent.com/105152886/169511732-8d3eeaee-6653-48ba-8362-f9cb5b36edec.jpg)| Ultrasonic Sensor ![](https://5.imimg.com/data5/RJ/LV/GJ/SELLER-5015976/ultra-sonic-sensor-hc-sr04-500x500.jpg)|
+||||
+|4.| Load carrying| Strong Acrylic Base ![](https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg)| Strong top Mount ![](https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg)||
+||||
+|5.| Easily Accessible / Controllable| DSM RC receiver ![](https://i.ebayimg.com/images/g/H1QAAOSwLG9gjuIV/s-l225.jpg)| Bluetooth Module (HC-05) ![](https://5.imimg.com/data5/RM/RT/IX/SELLER-5443814/motion-sensor-250x250.jpg)| Wifi-Module ![](https://image.made-in-china.com/43f34j00BhMYLAnGkVcy/2-4G-Rtl8723bu-USB-Bluetooth-WiFi-Chip-RF-Module-for-Internet-Radio.jpg)|
+||||
+|6.| Robot should be able to move for a distance| Conveyor Belts ![](https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg)| Wheels ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWcbOHJl15SQ0YDuk-obiGCfHCUMeaZIPbdXxw846CXjtmJ3cubVViXg3IuH4nn6GkU&usqp=CAU)| Chain Conveyor ![](http://kcm.co.jp/english/product/kogata/image/product02b.jpg)|
 
