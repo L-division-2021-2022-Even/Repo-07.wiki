@@ -34,7 +34,7 @@
 ||||
 |4.| Load carrying| Strong Acrylic Base ![](https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg)| Strong top Mount ![](https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg)||
 ||||
-|5.| Easily Accessible / Controllable| DSM RC receiver ![](https://i.ebayimg.com/images/g/H1QAAOSwLG9gjuIV/s-l225.jpg)| Bluetooth Module (HC-05) ![](https://5.imimg.com/data5/RM/RT/IX/SELLER-5443814/motion-sensor-250x250.jpg)| Wifi-Module ![](https://image.made-in-china.com/43f34j00BhMYLAnGkVcy/2-4G-Rtl8723bu-USB-Bluetooth-WiFi-Chip-RF-Module-for-Internet-Radio.jpg)|
+|5.| Easily Accessible / Controllable| DSM RC receiver ![](https://i.ebayimg.com/images/g/H1QAAOSwLG9gjuIV/s-l225.jpg)| Bluetooth Module (HC-05) ![](https://5.imimg.com/data5/RM/RT/IX/SELLER-5443814/motion-sensor-250x250.jpg)| Wi-fi-Module ![](https://image.made-in-china.com/43f34j00BhMYLAnGkVcy/2-4G-Rtl8723bu-USB-Bluetooth-WiFi-Chip-RF-Module-for-Internet-Radio.jpg)|
 ||||
-|6.| Robot should be able to move for a distance| Conveyor Belts ![](https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg)| Wheels ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWcbOHJl15SQ0YDuk-obiGCfHCUMeaZIPbdXxw846CXjtmJ3cubVViXg3IuH4nn6GkU&usqp=CAU)| Chain Conveyor ![](http://kcm.co.jp/english/product/kogata/image/product02b.jpg)|
+|6.| Robot should be able to move for a distance| Conveyor Belts <img src="https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg" width="100" height="100">| Wheels <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWcbOHJl15SQ0YDuk-obiGCfHCUMeaZIPbdXxw846CXjtmJ3cubVViXg3IuH4nn6GkU&usqp=CAU" width="100" height="100"> | Chain Conveyor <img src="http://kcm.co.jp/english/product/kogata/image/product02b.jpg" width="100" height="100">|
 
