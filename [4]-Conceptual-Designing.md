@@ -1,13 +1,13 @@
 # Knowing the Functions required by the Client
 |Sl.No| Function from the Client Perspective| Function from the Designer Perspective|
 |-----|-------------------------------------|---------------------------------------|
-|1.| Self-Balancing Property| Robot should stand up and balance itself|
-|||Robot should NOT fall down while moving|
+|1.| Jumping from one place to another. | Robot should stand up and balance itself|
+|||Robot should NOT fall down while moving / jumping|
 | | | |
 |2.| Should detect objects nearby | Robot should be able to change it's path depending on obstacles|
 ||| Robot should avoid hitting obstacles|
 | | | | 
-|3.| Should be able to carry a weight of <=1 kg| Robot should not get imbalanced when carrying weight|
+|3.| Should be able to balance itself| Robot should not get imbalanced while jumping / moving|
 | | | | 
 |4.| Should be controllable by devices| Robot should have a remote connection, which can be operated by humans|
 | | | | 
@@ -18,6 +18,7 @@
 | | | | 
 |7.| Should have a on / off switch| Robot needs to be equipped with a switch to control it|
 
+
 # Function Tree
 ### A function tree is a diagram which showcases on how functions are _related_ to other functions in a system.
 ![image](https://user-images.githubusercontent.com/105152886/169437002-79dea900-b892-49be-9637-4be6a13f7cd1.png)
@@ -26,15 +27,15 @@
 ### The morphological chart is a method to generate ideas in an analytical and systematic manner.
 |Sl.No| Function / Subfunction| Means 1| Means 2| Means 3| 
 |-----|-----------------------|--------|--------|--------|
-|1.|Self-Balancing when disturbed|GY-521 and MPU 6050 <br /><img src="https://static.cytron.io/image/cache/catalog/products/SN-MPU6050/SN-MPU6050-150x150.jpg" width="100" height="100">| Force Detection Sensor <br /><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzpkbNluz5ZFXlqNrOMY-a0RE4KuByi4uNw&usqp=CAU" width="100" height="100">| 
+|1.|Jumping from one place to another.|GY-521 and MPU 6050 <br /><img src="https://static.cytron.io/image/cache/catalog/products/SN-MPU6050/SN-MPU6050-150x150.jpg" width="100" height="100">| Force Detection Sensor <br /><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzpkbNluz5ZFXlqNrOMY-a0RE4KuByi4uNw&usqp=CAU" width="100" height="100">| 
 ||||
-|2.| Movement without imbalance| BO DC Motor <br /><img src="https://user-images.githubusercontent.com/105152886/169509960-f2a3d0b4-d072-4029-915e-42f8bcf120ab.png" width="100" height="100"> | Stepper Motor <br /><img src="https://m.media-amazon.com/images/I/61Kt8QZS2PL._SX466_.jpg" width="100" height="100">| |
+|2.| Robot should not fall while jumping.| BO DC Motor <br /><img src="https://user-images.githubusercontent.com/105152886/169509960-f2a3d0b4-d072-4029-915e-42f8bcf120ab.png" width="100" height="100"> | Stepper Motor <br /><img src="https://m.media-amazon.com/images/I/61Kt8QZS2PL._SX466_.jpg" width="100" height="100">| |
 ||||
-|3.| Object Detection | IR sensor <br /><img src="https://simg.nicepng.com/png/small/772-7727676_ir-sensor-infrared-sensor.png" width="100" height="100">| Proximity Sensor <br /><img src="https://user-images.githubusercontent.com/105152886/169511732-8d3eeaee-6653-48ba-8362-f9cb5b36edec.jpg" width="100" height="100">| Ultrasonic Sensor <br /><img src="https://5.imimg.com/data5/RJ/LV/GJ/SELLER-5015976/ultra-sonic-sensor-hc-sr04-500x500.jpg" width="100" height="100">|
+|3.| Robot should detect obstacles and change it's path.| IR sensor <br /><img src="https://simg.nicepng.com/png/small/772-7727676_ir-sensor-infrared-sensor.png" width="100" height="100">| Proximity Sensor <br /><img src="https://user-images.githubusercontent.com/105152886/169511732-8d3eeaee-6653-48ba-8362-f9cb5b36edec.jpg" width="100" height="100">| Ultrasonic Sensor <br /><img src="https://5.imimg.com/data5/RJ/LV/GJ/SELLER-5015976/ultra-sonic-sensor-hc-sr04-500x500.jpg" width="100" height="100">|
 ||||
-|4.| Load carrying| Strong Acrylic Base <br /><img src="https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg" width="100" height="100">| Strong top Mount <br /><img src="https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg" width="100" height="100">||
+|4.| Robot should be able to croak.| Strong Acrylic Base <br /><img src="https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg" width="100" height="100">| Strong top Mount <br /><img src="https://m.media-amazon.com/images/I/41dZuW4ZWbL._SX355_.jpg" width="100" height="100">||
 ||||
 |5.| Easily Accessible / Controllable| DSM RC receiver <br /><img src="https://i.ebayimg.com/images/g/H1QAAOSwLG9gjuIV/s-l225.jpg" width="100" height="100">| Bluetooth Module (HC-05) <br /><img src="https://5.imimg.com/data5/RM/RT/IX/SELLER-5443814/motion-sensor-250x250.jpg" width="100" height="100">| Wi-fi-Module <br /><img src="https://image.made-in-china.com/43f34j00BhMYLAnGkVcy/2-4G-Rtl8723bu-USB-Bluetooth-WiFi-Chip-RF-Module-for-Internet-Radio.jpg" width="100" height="100">|
 ||||
-|6.| Robot should be able to move for a distance| Conveyor Belts <br /> <img src="https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg" width="100" height="100">| Wheels <br /> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWcbOHJl15SQ0YDuk-obiGCfHCUMeaZIPbdXxw846CXjtmJ3cubVViXg3IuH4nn6GkU&usqp=CAU" width="100" height="100"> | Chain Conveyor <br /><img src="http://kcm.co.jp/english/product/kogata/image/product02b.jpg" width="100" height="100">|
+|6.| The robot should be able to walk if possible.| Conveyor Belts <br /> <img src="https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg" width="100" height="100">| Wheels <br /> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWcbOHJl15SQ0YDuk-obiGCfHCUMeaZIPbdXxw846CXjtmJ3cubVViXg3IuH4nn6GkU&usqp=CAU" width="100" height="100"> | Chain Conveyor <br /><img src="http://kcm.co.jp/english/product/kogata/image/product02b.jpg" width="100" height="100">|
 
