@@ -21,6 +21,7 @@ Client is in need of a robot that showcases and imparts the Balancing feature of
 |15. |Do you need the robot to detect objects and change it's path?| Yes.| Objective|
 |16. |Do you want LED's to be installed so that it could be used in dark places?| Yes.| Objective & Function|
 |17. |How many legs / limbs are required? | 2 or 4| Objective|
+|18. | Do you have any battery backup required? | Yes, once charged, it should last for atleast 3 hours| Objective|
 
 
 # Problem Definition 1.0
