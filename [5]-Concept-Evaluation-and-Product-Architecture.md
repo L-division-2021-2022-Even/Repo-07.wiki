@@ -1,1 +1,46 @@
-Hello
+# Task-1: Assigning weights to the desired functions.
+|Objectives |Weights|
+|-----------|-------|
+|The robot should be able to jump. |9|
+|The robot should be controllable via devices. |4|
+|The weight should be evenly distributed. |8|
+|The robot should be able to croak.|5|
+|The robot should detect objects, and change it's path. |7|
+
+# Task-2: PUGH Chart
+|Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|--------|--------|--------|--------|         
+|**The robot should be able to jump.**|**9**|0|Datum|0|0|
+|**The robot should be controllable via devices.**|**4**|+|Datum|+|+|
+|**The weight should be evenly distributed.**|**10**|+|Datum|0|0|
+|**The robot should be able to croak / buzz.**|**5**|+|Datum|0|0|
+|**The robot should detect objects, and change it's path.**|**7**|+|Datum|0|0|
+|Score(+)||19|0|5|13|
+|Score (-)||0|0|8|0|
+|**Total**||**19**|**0**|**-3**|**13**|
+
+# Task-3: Justification of the scores given.
+### Why did we give the scores for the designs as follows?
+|Design No.| Objectives| Score Allocated| Why? |
+|----------|-----------|----------------|----------------------------|
+|**1**|The robot should be able to jump.|0|The robot cannot really jump here because of the large weight it has|
+||The robot should be controllable via devices.|10| There is a lot of space to put in the required sensors to achieve the desired result|
+||The weight should be evenly distributed.|9| There is no chance of imbalance here, as the robot does not exactly jump with it's weight|
+||The robot should be able to croak / buzz.|8| There is a lot of room available to put in the sensor|
+||The robot should detect objects, and change it's path.|5| Due to it's large size, the amount of data loss is huge|
+||||
+|**2**|The robot should be able to jump.|0| DATUM|
+||The robot should be controllable via devices.|0|DATUM|
+||The weight should be evenly distributed.|0| DATUM|
+||The robot should be able to croak / buzz.|0| DATUM|
+||The robot should detect objects, and change it's path.|0|DATUM|
+|**3**|The robot should be able to jump.|-1| It can only walk due to it's vertical height being large|
+||The robot should be controllable via devices. |9|Has a lot of housing for sensors to be placed|
+||The weight should be evenly distributed.|| Not a problem here, as we do not aim to perfectly jump the robot|
+||The robot should be able to croak / buzz. ||Have a lot of room available for buzzer placement|
+||The robot should detect objects, and change it's path.|    |Have a lot of room available for sensor placement|
+|**4**|The robot should be able to jump.|||
+||The robot should be controllable via devices.|||
+||The weight should be evenly distributed.|||
+||The robot should be able to croak / buzz.|||
+||The robot should detect objects, and change it's path.|||
