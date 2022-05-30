@@ -50,7 +50,7 @@
 # Function Clustering
 ![image](https://user-images.githubusercontent.com/105152886/171068790-e289c268-c92b-4870-873f-8eaafb562721.png)
 
-## Interaction between Sub-Systems
+# Interaction between Sub-Systems
 |Sl.No|Sub-System|
 |-----|----------|
 |1| Jumping / Walking|
@@ -74,14 +74,14 @@
 
 |Controllable| Object Detection| Jumping / Walking| Precision|
 |------------|-----------------|------------------|----------|
-|Spatial Interaction |_Yes_ | _Yes_ | _Yes_| 
+|Spatial Interaction |No_ | _Yes_ | No_| 
 |Data Interaction |_Yes_ | _Yes_ | _No_ |
 |Material Interaction| _No_ | _No_ | _No_ |
 
 |Precision| Object Detection| Controllable| Jumping / Walking|
 |---------|-----------------|-------------|------------------|
-|Spatial Interaction |_Yes_ | _Yes_ | _Yes_| 
-|Data Interaction |_Yes_ | _Yes_ | _No_ |
+|Spatial Interaction |_Yes_ | _No_ | _Yes_| 
+|Data Interaction | _No_ | _Yes_ | _No_ |
 |Material Interaction| _No_ | _No_ | _No_ |
 
 
