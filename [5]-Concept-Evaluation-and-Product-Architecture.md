@@ -28,19 +28,21 @@
 ||The weight should be evenly distributed.|9| There is no chance of imbalance here, as the robot does not exactly jump with it's weight|
 ||The robot should be able to croak / buzz.|8| There is a lot of room available to put in the sensor|
 ||The robot should detect objects, and change it's path.|5| Due to it's large size, the amount of data loss is huge|
-||||
+|||||
 |**2**|The robot should be able to jump.|0| DATUM|
 ||The robot should be controllable via devices.|0|DATUM|
 ||The weight should be evenly distributed.|0| DATUM|
 ||The robot should be able to croak / buzz.|0| DATUM|
 ||The robot should detect objects, and change it's path.|0|DATUM|
+|||||
 |**3**|The robot should be able to jump.|-1| It can only walk due to it's vertical height being large|
 ||The robot should be controllable via devices. |9|Has a lot of housing for sensors to be placed|
 ||The weight should be evenly distributed.|| Not a problem here, as we do not aim to perfectly jump the robot|
 ||The robot should be able to croak / buzz. ||Have a lot of room available for buzzer placement|
 ||The robot should detect objects, and change it's path.|    |Have a lot of room available for sensor placement|
-|**4**|The robot should be able to jump.|||
-||The robot should be controllable via devices.|||
-||The weight should be evenly distributed.|||
-||The robot should be able to croak / buzz.|||
-||The robot should detect objects, and change it's path.|||
+|||||
+|**4**|The robot should be able to jump.||The weight distribution is uneven, more weight on the top body.|
+||The robot should be controllable via devices.||Not a lot of space, and also the shape of the robot blocks a lot of reactions to sensors.|
+||The weight should be evenly distributed.||Weight distribution is uneven.|
+||The robot should be able to croak / buzz.||There is a space in the middle to house sensors.|
+||The robot should detect objects, and change it's path.||Sensor placement is possible in the middle part of the bot.|
