@@ -32,11 +32,25 @@
 ||||
 |2.| Robot should not fall while jumping.| Motor Drivers <br /><img src="https://m.media-amazon.com/images/I/81lWSlTZr5L._AC_UL480_FMwebp_QL65_.jpg" width="100" height="100"> | Evenly Weighted body <br /><img src="https://www.researchgate.net/publication/332738314/figure/fig1/AS:753092941336576@1556562757562/Imitate-a-jumping-motion-of-the-frog-a-The-trunk-and-legs-contract-The-robot-prepares.png" width="100" height="100">| |
 ||||
-|3.| Robot should detect obstacles and change it's path.| Proximity sensor <br /><img src="https://simg.nicepng.com/png/small/772-7727676_ir-sensor-infrared-sensor.png" width="100" height="100">| Proximity Sensor <br /><img src="https://user-images.githubusercontent.com/105152886/169511732-8d3eeaee-6653-48ba-8362-f9cb5b36edec.jpg" width="100" height="100">| Ultrasonic Sensor <br /><img src="https://5.imimg.com/data5/RJ/LV/GJ/SELLER-5015976/ultra-sonic-sensor-hc-sr04-500x500.jpg" width="100" height="100">|
+|3.| Robot should detect obstacles and change it's path.| IR Sensor <br /><img src="https://simg.nicepng.com/png/small/772-7727676_ir-sensor-infrared-sensor.png" width="100" height="100">| Proximity Sensor <br /><img src="https://user-images.githubusercontent.com/105152886/169511732-8d3eeaee-6653-48ba-8362-f9cb5b36edec.jpg" width="100" height="100">| Ultrasonic Sensor <br /><img src="https://5.imimg.com/data5/RJ/LV/GJ/SELLER-5015976/ultra-sonic-sensor-hc-sr04-500x500.jpg" width="100" height="100">|
 ||||
 |4.| Robot should be able to croak.| Sound Buzzer <br /><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRNoE3omIwU90aTzv8b-sKxH7j3QHHntHqNq3kI8zfImeyVW0s_YwJMcDnrTtQ4VLTHLGSS4Fkrvj_jog3xOCYcRs5PvLMWez1i7Y5arkk1WqfmYHWSb9woZw&usqp=CAE" width="100" height="100">|||
 ||||
 |5.| Easily Accessible / Controllable| RC Controller <br /><img src="https://i.ebayimg.com/images/g/H1QAAOSwLG9gjuIV/s-l225.jpg" width="100" height="100">| Bluetooth Module (HC-05) <br /><img src="https://5.imimg.com/data5/RM/RT/IX/SELLER-5443814/motion-sensor-250x250.jpg" width="100" height="100">| Wi-fi-Module <br /><img src="https://image.made-in-china.com/43f34j00BhMYLAnGkVcy/2-4G-Rtl8723bu-USB-Bluetooth-WiFi-Chip-RF-Module-for-Internet-Radio.jpg" width="100" height="100">|
 ||||
 |6.| The robot should be able to walk if possible.| Conveyor Belts <br /> <img src="https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg" width="100" height="100">| Legs <br /> <img src="https://callisto.ggsrv.com/imgsrv/FastFetch/UBER1/ZI-5EEE-2020-JUN30-IDSI-800-2" width="100" height="100"> | Chain Conveyor <br /><img src="http://kcm.co.jp/english/product/kogata/image/product02b.jpg" width="100" height="100">|
+
+# Design Prototypes
+#### Design 1
+<img src="https://user-images.githubusercontent.com/105152886/171063642-9c486fb4-9093-402e-9cfb-452307131f2e.jpg" width=700 height=700>
+
+#### Design 2
+
+
+#### Design 3
+<img src="https://user-images.githubusercontent.com/105152886/171063835-36da0682-5b99-48f1-a28f-278ec7da5bb7.jpg" width=700 height=650>
+
+#### Design 4
+<img src="https://user-images.githubusercontent.com/105152886/171064118-063ea6d8-f90d-4a1c-b1da-92a36fcf6cde.jpeg" width=700 height=650>
+
 
