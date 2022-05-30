@@ -21,7 +21,8 @@
 
 # Function Tree
 ### A function tree is a diagram which showcases on how functions are _related_ to other functions in a system.
-![image](https://user-images.githubusercontent.com/105152886/169437002-79dea900-b892-49be-9637-4be6a13f7cd1.png)
+![image](https://user-images.githubusercontent.com/105152886/170998531-66c0856a-c8e9-49bb-a194-865d1f870de2.png)
+
 
 # Morphological Chart
 ### The morphological chart is a method to generate ideas in an analytical and systematic manner.
