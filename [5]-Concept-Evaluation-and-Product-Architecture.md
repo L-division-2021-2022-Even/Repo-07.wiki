@@ -11,13 +11,13 @@
 |Design Objectives| Weights| Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|         
 |**The robot should be able to jump.**|**9**|0|Datum|0|0|
-|**The robot should be controllable via devices.**|**4**|+|Datum|+|+|
-|**The weight should be evenly distributed.**|**10**|+|Datum|0|0|
-|**The robot should be able to croak / buzz.**|**5**|+|Datum|0|0|
-|**The robot should detect objects, and change it's path.**|**7**|+|Datum|0|0|
-|Score(+)||19|0|5|13|
-|Score (-)||0|0|8|0|
-|**Total**||**19**|**0**|**-3**|**13**|
+|**The robot should be controllable via devices.**|**4**|++|Datum|+|-|
+|**The weight should be evenly distributed.**|**10**|+|Datum|0|-|
+|**The robot should be able to croak / buzz.**|**5**|+|Datum|+|+|
+|**The robot should detect objects, and change it's path.**|**7**|+|Datum|+|+|
+|Score(+)||30|0|5|13|
+|Score (-)||0|0|0|-14|
+|**Total**||**30**|**0**|**16**|**13**|
 
 # Task-3: Justification of the scores given.
 ### Why did we give the scores for the designs as follows?
