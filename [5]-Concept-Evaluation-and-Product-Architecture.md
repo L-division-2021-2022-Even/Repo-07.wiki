@@ -46,3 +46,6 @@
 ||The weight should be evenly distributed.||Weight distribution is uneven.|
 ||The robot should be able to croak / buzz.||There is a space in the middle to house sensors.|
 ||The robot should detect objects, and change it's path.||Sensor placement is possible in the middle part of the bot.|
+
+# Function Clustering
+![image](https://user-images.githubusercontent.com/105152886/171068790-e289c268-c92b-4870-873f-8eaafb562721.png)
