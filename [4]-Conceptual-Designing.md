@@ -21,7 +21,8 @@
 
 # Function Tree
 ### A function tree is a diagram which showcases on how functions are _related_ to other functions in a system.
-![image](https://user-images.githubusercontent.com/105152886/170998531-66c0856a-c8e9-49bb-a194-865d1f870de2.png)
+![image](https://user-images.githubusercontent.com/105152886/171170035-4aacf980-4bec-4748-8beb-eb2ad93a9a56.png)
+
 
 
 # Morphological Chart
