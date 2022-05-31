@@ -68,9 +68,16 @@
 
 |Controllability| Object Detection| Hopping|
 |---------------|-----------------|--------|
-|Spatial Interaction |No_ | _Yes_ | No_| 
+|Spatial Interaction |_No_ | _Yes_ | No_| 
 |Data Interaction |_Yes_ | _Yes_ | _No_ |
 |Material Interaction| _No_ | _No_ | _No_ |
+
+### Selected Design
+
+Now based on the PUGH chart, the evaluation leads us to select the **Design 2** as our course project. It is sleek, solid and also very practical in size as compared to a frog.
+
+<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=600 height=500>
+<img src="https://user-images.githubusercontent.com/105152886/171192767-a39aeed1-f055-4a2e-807e-3c57b7c9c84d.jpg" width=500 height=500>
 
 
 
