@@ -79,11 +79,16 @@ Now based on the PUGH chart, the evaluation leads us to select the **Design 2** 
 <img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=600 height=500>
 <img src="https://user-images.githubusercontent.com/105152886/171192767-a39aeed1-f055-4a2e-807e-3c57b7c9c84d.jpg" width=500 height=500>
 
-The mechanism of the robot is as follows:
-1) The motor is connected to the Motor Drivers with the help of an Arduino.
-2) This motor is connected to a spring load, which pushes the spring, and when released will hop onto forward.
-3) The motor drivers are necessary to give information as to **when to hop**.
-4) The IR sensor if detects an obstacle, sends the data to the Arduino. This data is sent to the Motor Drivers, and hence the rotation is stopped.
-5) The Buzzer is hence activated.
+### Great, but how does the Bot work?
+#### The mechanism of the robot is as follows:
+**1)** The motor is connected to the Motor Drivers with the help of an Arduino.
+
+**2)** This motor is connected to a spring load, which pushes the spring, and when released will hop onto forward.
+
+**3)** The motor drivers are necessary to give information as to **when to hop**.
+
+**4)** The IR sensor if detects an obstacle, sends the data to the Arduino. This data is sent to the Motor Drivers, and hence the rotation is stopped.
+
+**5)** The Buzzer is hence activated.
 
 
