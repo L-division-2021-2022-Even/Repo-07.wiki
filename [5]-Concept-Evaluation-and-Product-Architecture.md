@@ -23,11 +23,11 @@
 ### Why did we give the scores for the designs as follows?
 |Design No.| Objectives| Score Allocated| Why? |
 |----------|-----------|----------------|----------------------------|
-|**1**|The robot should be able to jump.|0|The robot cannot really jump here because of the large weight it has|
-||The robot should be controllable via devices.|10| There is a lot of space to put in the required sensors to achieve the desired result|
-||The weight should be evenly distributed.|9| There is no chance of imbalance here, as the robot does not exactly jump with it's weight|
-||The robot should be able to croak / buzz.|8| There is a lot of room available to put in the sensor|
-||The robot should detect objects, and change it's path.|5| Due to it's large size, the amount of data loss is huge|
+|**1**|The robot should be able to jump.|-9|The robot cannot really jump here because of the large weight it has|
+||The robot should be controllable via devices.|8| There is a lot of space to put in the required sensors to achieve the desired result|
+||The weight should be evenly distributed.|10| There is no chance of imbalance here, as the robot does not exactly jump with it's weight|
+||The robot should be able to croak / buzz.|5| There is a lot of room available to put in the sensor|
+||The robot should detect objects, and change it's path.|7| Due to it's large size, the amount of data loss is huge|
 |||||
 |**2**|The robot should be able to jump.|0| DATUM|
 ||The robot should be controllable via devices.|0|DATUM|
@@ -35,17 +35,17 @@
 ||The robot should be able to croak / buzz.|0| DATUM|
 ||The robot should detect objects, and change it's path.|0|DATUM|
 |||||
-|**3**|The robot should be able to jump.|-1| It can only walk due to it's vertical height being large|
-||The robot should be controllable via devices. |9|Has a lot of housing for sensors to be placed|
-||The weight should be evenly distributed.|| Not a problem here, as we do not aim to perfectly jump the robot|
-||The robot should be able to croak / buzz. ||Have a lot of room available for buzzer placement|
-||The robot should detect objects, and change it's path.|    |Have a lot of room available for sensor placement|
+|**3**|The robot should be able to jump.|-9| It can only walk due to it's vertical height being large|
+||The robot should be controllable via devices. |4|Has a lot of housing for sensors to be placed|
+||The weight should be evenly distributed.|10| Not a problem here, as we do not aim to perfectly jump the robot|
+||The robot should be able to croak / buzz. |5|Have a lot of room available for buzzer placement|
+||The robot should detect objects, and change it's path.|7|Have a lot of room available for sensor placement|
 |||||
-|**4**|The robot should be able to jump.||The weight distribution is uneven, more weight on the top body.|
-||The robot should be controllable via devices.||Not a lot of space, and also the shape of the robot blocks a lot of reactions to sensors.|
-||The weight should be evenly distributed.||Weight distribution is uneven.|
-||The robot should be able to croak / buzz.||There is a space in the middle to house sensors.|
-||The robot should detect objects, and change it's path.||Sensor placement is possible in the middle part of the bot.|
+|**4**|The robot should be able to jump.|0|The weight distribution is uneven, more weight on the top body.|
+||The robot should be controllable via devices.|-4|Not a lot of space, and also the shape of the robot blocks a lot of reactions to sensors.|
+||The weight should be evenly distributed.|-10|Weight distribution is uneven.|
+||The robot should be able to croak / buzz.|5|There is a space in the middle to house sensors.|
+||The robot should detect objects, and change it's path.|7|Sensor placement is possible in the middle part of the bot.|
 
 # Function Clustering
 ![image](https://user-images.githubusercontent.com/105152886/171068790-e289c268-c92b-4870-873f-8eaafb562721.png)
