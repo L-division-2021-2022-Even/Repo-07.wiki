@@ -1,7 +1,7 @@
-## Need Statement
+## Need Statement of the Client
 Client is in need of a robot that mimics a frog's hopping ability.
 
-## Questionnaire
+## Getting to know the Client's need- A Questionnaire.
 |Sl.No |Question(s)|Answer(s)|Objective / Function / Constraint|
 |------|-----------|---------|---------------------------------|
 |1. |What do you want to mimic?|I want the robot to mimic a frog, it's motion.| Objective|
