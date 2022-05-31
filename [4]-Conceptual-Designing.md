@@ -45,6 +45,7 @@
 <img src="https://user-images.githubusercontent.com/105152886/171063642-9c486fb4-9093-402e-9cfb-452307131f2e.jpg" width=700 height=700>
 
 #### Design 2
+<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=700 height 700>
 
 
 #### Design 3
