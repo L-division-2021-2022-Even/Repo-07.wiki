@@ -7,8 +7,8 @@ Client is in need of a robot that mimics a frog.
 |1. |What do you want to mimic?|I want the robot to mimic a frog, it's motion.| Objective|
 |2. |How portable does the bot have to be?|The robot should be as small in size as possible, as it is a prototype for educational purposes. |Objective|
 |3. |Build quality of the robot?|High grade ABS filament, thin foam or acrylic.| Objective|
-|4. |Weight of the robot?| Less than 1000 grams| Constraint & Objective|
-|5. |How many such robots do you need?| One | Constraint & Objective|
+|4. |Weight of the robot?| Less than 1000 grams| Constraint |
+|5. |How many such robots do you need?| One | Constraint |
 |6. |Do you have any deadline for the project submission?| Should be ready within 30 days from the initial date.| Constraint|
 |7. |Budget restriction?| Total cost should be less than 5000 INR| Constraint| 
 |8. |How do you need the operation of the robot to be done?| No control required per se, but via Bluetooth or radio controlled would be a nice add on.| Function|
