@@ -44,11 +44,14 @@
 <img src="https://user-images.githubusercontent.com/105152886/171063642-9c486fb4-9093-402e-9cfb-452307131f2e.jpg" width=700 height=700>
 
 #### Design 2
-<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=700 height 700>
+<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=600 height=500>
+<img src="https://user-images.githubusercontent.com/105152886/171192767-a39aeed1-f055-4a2e-807e-3c57b7c9c84d.jpg" width=500 height=500>
+
 
 
 #### Design 3
-<img src="https://user-images.githubusercontent.com/105152886/171063835-36da0682-5b99-48f1-a28f-278ec7da5bb7.jpg" width=700 height=650>
+<img src="https://user-images.githubusercontent.com/105152886/171190522-f6662c54-34b7-4d3f-a722-bb5f0c830c08.jpg" width=700 height=650>
+
 
 #### Design 4
 <img src="https://user-images.githubusercontent.com/105152886/171064118-063ea6d8-f90d-4a1c-b1da-92a36fcf6cde.jpeg" width=700 height=650>
