@@ -1,22 +1,20 @@
 # Knowing the Functions required by the Client
 |Sl.No| Function from the Client Perspective| Function from the Designer Perspective|
 |-----|-------------------------------------|---------------------------------------|
-|1.| Jumping from one place to another. | Robot should stand up and balance itself|
-|||Robot should NOT fall down while moving / jumping|
+|1.| Jumping from one place to another. | Robot should start hopping after commanding it to do so.|
+|||Robot should NOT fall down while jumping.|
 | | | |
-|2.| Should detect objects nearby | Robot should be able to change it's path depending on obstacles|
-||| Robot should avoid hitting obstacles|
+|2.| Should detect objects nearby and hence, stop.| Robot should avoid hitting obstacles.|
+||||
 | | | | 
-|3.| Should be able to balance itself| Robot should not get imbalanced while jumping / moving|
+|3.| Should be able to balance itself while hopping.| Robot should not get imbalanced while jumping.|
 | | | | 
-|4.| Should be controllable by devices| Robot should have a remote connection, which can be operated by humans|
+|4.| Should be controllable by devices.| Robot should have a remote connection, which can be operated by humans.|
 | | | | 
-|5.| Should be able to move| Robot should have a part that allows it to move in directions commanded to|
-||| Robot should have a receiver to receive signals|
+|5.| Should be able to connect through Bluetooth. | Robot should have a part that allows it to move in directions commanded to.|
+||| Robot should have a receiver to receive signals.|
 | | | | 
-|6.| Should be able to precisely move around| Robot should have motors that precisely help it to move around|
-| | | | 
-|7.| Should have a on / off switch| Robot needs to be equipped with a switch to control it|
+|7.| Should have a on / off switch.| Robot needs to be equipped with a switch to control it.|
 
 
 # Function Tree
