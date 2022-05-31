@@ -58,3 +58,7 @@ Design of **one** Portable, Frog Robot which weights **less** than 1000 grams, a
 ### Problem Definition 1.3 (Based on the Functions)
 
 Design of a Frog Robot which can hop like a frog, be controlled with the help of a Bluetooth Module, to stop when it detects objects, and have Buzzing sound when it detects an object.
+
+## Final Problem Statement
+
+Designing of a Portable, Frog Robot for an educational purpose, which is built of Acrylic / ABS Filament, consists of 2 legs built of Acrylic sheet, and weighs less than 1000 grams. The robot is to be controlled preferably by Bluetooth, and voice commands are optional. The robot should detect the objects, and come to a stop. It should also be able to croak like a frog. The volume of the Robot should not exceed 2250 cubic centimeters, is to be built in 30 days, and the overall cost is not supposed to exceed 5000 INR.
