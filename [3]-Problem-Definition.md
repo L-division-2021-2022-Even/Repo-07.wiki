@@ -1,5 +1,5 @@
 # Need Statement
-Client is in need of a robot that showcases and imparts the Balancing feature of animals present in the nature.
+Client is in need of a robot that mimics a frog.
 
 ## Questionnaire
 |Sl.No |Question(s)|Answer(s)|Objective / Function / Constraint|
