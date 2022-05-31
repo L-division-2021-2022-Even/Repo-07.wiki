@@ -1,5 +1,5 @@
-# Need Statement
-Client is in need of a robot that mimics a frog.
+## Need Statement
+Client is in need of a robot that mimics a frog's hopping ability.
 
 ## Questionnaire
 |Sl.No |Question(s)|Answer(s)|Objective / Function / Constraint|
@@ -23,7 +23,7 @@ Client is in need of a robot that mimics a frog.
 |17. |How many legs / limbs are required? | 2 or 4| Objective|
 |18. | Do you have any battery backup required? | Yes, once charged, it should last for atleast 3 hours| Objective|
 
-## Identifying the Objectives
+## Identifying the Objectives to be achieved
 |Sl.No | Constraints|
 |-----|------------|
 |1.| Mimicking a Frog's hopping|
@@ -32,14 +32,29 @@ Client is in need of a robot that mimics a frog.
 |4.| Battery backup|
 |5.| The robot should buzz after it encounters an obstacle|
 
-## Problem Definition 1.1 (Based on the Objectives)
+### Problem Definition 1.1 (Based on the Objectives)
 
 Designing a Portable, Frog Robot which hops like a frog does, and should come to a **stop** and start **buzzing** when it detects an obstacle.
 
-## Problem Definition 1.2 (Based on the Constraints)
+##  Identifying the Constraints bounded by 
+|Sl.No| Constraints|
+|-----|------------|
+|1.| Weight to be less than 1000 grams|
+|2.| Model should be ready within 30 days of the initial start date|
+|3.| Overall cost of the build should be less than 5000 INR|
+|4.| Volume of the robot is supposed to not exceed 2250 cubic centimeters|
+
+### Problem Definition 1.2 (Based on the Constraints)
 
 Design of **one** Portable, Frog Robot which weights **less** than 1000 grams, and should have dimensions **lesser** than 2250 cubic centimeters. The cost of the robot should be less than 5000 INR.
 
-## Problem Definition 1.3 (Based on the Functions)
+## Identifying the Functions Desired 
+|Sl.No | Functions|
+|------|----------|
+|1.| The robot should be able to mimic frog's hopping ability|
+|2.| Robot should be controllable with the help of a Bluetooth Module|
+|3.| Robot should be able to detect objects and come to a stop|
+
+### Problem Definition 1.3 (Based on the Functions)
 
 Design of a Frog Robot which can hop like a frog, be controlled with the help of a Bluetooth Module, to stop when it detects objects, and have Buzzing sound when it detects an object.
