@@ -14,7 +14,6 @@
 | | | | 
 |5.| Should be able to connect through Bluetooth. | Robot should have a part that allows it to move in directions commanded to.|
 ||| Robot should have a receiver to receive signals.|
-| | | | 
 
 
 # Function Tree
