@@ -91,4 +91,9 @@ Now based on the PUGH chart, the evaluation leads us to select the **Design 2** 
 
 **5)** The Buzzer is hence activated.
 
+## Equipments required
+|Subsystems|Parts|
+|----------|-----|
+|Jumping| Motor (BO DC), Acrylic casing, Nuts and bolts|
+
 
