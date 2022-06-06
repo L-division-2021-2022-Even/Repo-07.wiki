@@ -22,6 +22,7 @@ Client is in need of a robot that mimics a frog's hopping ability.
 |16. |Do you want LED's to be installed so that it could be used in dark places?| Yes.| Objective|
 |17. |How many legs / limbs are required? | 2 or 4| Objective|
 |18. | Do you have any battery backup required? | Yes, once charged, it should last for atleast 3 hours| Objective|
+|19. |Do you like to have the frog move it's head?| Yes| Function|
 
 ## Identifying the Objectives to be achieved
 |Sl.No | Constraints|
@@ -55,6 +56,7 @@ Design of **one** Portable, Frog Robot which weights **less** than 1000 grams, a
 |2.| Robot should be controllable with the help of a Bluetooth Module|
 |3.| Robot should be able to detect objects and come to a stop|
 |4.| Robot should be able to croak like a frog|
+|5.| Robot should be able to rotate it's head|
 
 ### Problem Definition 1.3 (Based on the Functions)
 
