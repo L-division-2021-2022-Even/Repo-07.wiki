@@ -54,10 +54,11 @@ Design of **one** Portable, Frog Robot which weights **less** than 1000 grams, a
 |1.| The robot should be able to mimic frog's hopping ability|
 |2.| Robot should be controllable with the help of a Bluetooth Module|
 |3.| Robot should be able to detect objects and come to a stop|
+|4.| Robot should be able to croak like a frog|
 
 ### Problem Definition 1.3 (Based on the Functions)
 
-Design of a Frog Robot which can hop like a frog, be controlled with the help of a Bluetooth Module, to stop when it detects objects, and have Buzzing sound when it detects an object.
+Design of a Frog Robot which can hop like a frog, be controlled with the help of a Bluetooth Module, to stop when it detects objects, and also croak like a frog.
 
 ## Final Problem Statement
 
