@@ -12,8 +12,10 @@
 |4.| Should be controllable by devices.| Robot should have a remote connection, which can be operated by humans.|
 |||Robot should be equipped with a switch ON and OFF button.|
 | | | | 
-|5.| Should be able to connect through Bluetooth. | Robot should have a part that allows it to move in directions commanded to.|
-||| Robot should have a receiver to receive signals.|
+|5.| Robot should be able to tilt it's head like a frog| A motor which constantly allows for rotation of it's head|
+||||
+|6.| Robot should be equipped with a camera| A camera to help the robot go in small places, and spy|
+||||
 
 
 # Function Tree
@@ -32,11 +34,14 @@
 ||||
 |3.| Robot should detect obstacles and hence, stop| IR Sensor <br /><img src="https://simg.nicepng.com/png/small/772-7727676_ir-sensor-infrared-sensor.png" width="100" height="100">| Proximity Sensor <br /><img src="https://user-images.githubusercontent.com/105152886/169511732-8d3eeaee-6653-48ba-8362-f9cb5b36edec.jpg" width="100" height="100">| Ultrasonic Sensor <br /><img src="https://5.imimg.com/data5/RJ/LV/GJ/SELLER-5015976/ultra-sonic-sensor-hc-sr04-500x500.jpg" width="100" height="100">|
 ||||
-|4.| Robot should be able to croak| Sound Buzzer <br /><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRNoE3omIwU90aTzv8b-sKxH7j3QHHntHqNq3kI8zfImeyVW0s_YwJMcDnrTtQ4VLTHLGSS4Fkrvj_jog3xOCYcRs5PvLMWez1i7Y5arkk1WqfmYHWSb9woZw&usqp=CAE" width="100" height="100">|||
+|4.| Robot should be able to croak| Sound Buzzer <br /><img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRNoE3omIwU90aTzv8b-sKxH7j3QHHntHqNq3kI8zfImeyVW0s_YwJMcDnrTtQ4VLTHLGSS4Fkrvj_jog3xOCYcRs5PvLMWez1i7Y5arkk1WqfmYHWSb9woZw&usqp=CAE" width="100" height="100">| Speaker <br /><img src="https://user-images.githubusercontent.com/105152886/172277023-b45ff92f-f71e-41c8-827a-30b187cee664.png" width="100" height="100">|||
 ||||
 |5.| Robot should be accessible remotely | RC Controller <br /><img src="https://i.ebayimg.com/images/g/H1QAAOSwLG9gjuIV/s-l225.jpg" width="100" height="100">| Bluetooth Module (HC-05) <br /><img src="https://5.imimg.com/data5/RM/RT/IX/SELLER-5443814/motion-sensor-250x250.jpg" width="100" height="100">| Wi-fi-Module <br /><img src="https://image.made-in-china.com/43f34j00BhMYLAnGkVcy/2-4G-Rtl8723bu-USB-Bluetooth-WiFi-Chip-RF-Module-for-Internet-Radio.jpg" width="100" height="100">|
 ||||
 |6.| The robot should be able to **hop** and **land** with ease| Conveyor Belts <br /> <img src="https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg" width="100" height="100">| Legs <br /> <img src="https://callisto.ggsrv.com/imgsrv/FastFetch/UBER1/ZI-5EEE-2020-JUN30-IDSI-800-2" width="100" height="100"> | Chain Conveyor <br /><img src="http://kcm.co.jp/english/product/kogata/image/product02b.jpg" width="100" height="100">|
+||||
+|7.| Robot should be equipped with a camera| ESP-32 Camera <br /><img src="https://user-images.githubusercontent.com/105152886/172277189-d02e0559-3dfb-4043-bfd4-fae07b001301.png" width=100 height=100>| Rasp-pi with Cam <br /><img src="https://user-images.githubusercontent.com/105152886/172277321-2251e8d7-f0b0-48ce-a6a2-b24de8d5f631.png" width=100 height=100>|
+
 
 # Design Prototypes
 #### Design 1
