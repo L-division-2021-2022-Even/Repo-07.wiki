@@ -2,7 +2,20 @@
 # Bill of Materials
 |Sl.No.|Sub System|Material|Quantity|Cost|
 |------|----------|--------|--------|----|
-|1|Control Ability|Switch|1|60/-|
-|||Motor Driver|1|102/-|
-|||Servo Motor|1|250/-|
-|||jumper wires||70/-|
+|1| Control Ability|||
+||| Switch|1| 50|
+||| Motor Driver (L298H) |1|200|
+||| Servo Motor|1|250|
+||| IR sensor|1| 100|
+||||
+|2| Hopping|||
+|||Gear DC motor (1 kg cm torque) |1| 200|
+||| Arduino Nano|1| 800|
+||||
+|3| Body|||
+||| Acrylic Sheet| 3 count of 15 cm, 1 count of 5-6cm| N/A|
+||| U shaped Metal rod | 1| 50|
+||| Heavy Duty Rubber Band| 1| 50|
+|4| Common requirements|||
+||| Single stranded wires| 2 meters| 30|
+||| 
