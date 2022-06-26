@@ -7,7 +7,7 @@
 ||| Motor Driver (L298H) |1|200|
 ||| Servo Motor|1|250|
 ||| IR sensor|1| 100|
-|||Buzzer|1|100|
+|||Speaker|1|200|
 ||||
 |2| Hopping|||
 |||Gear DC motor (1 kg cm torque) |1| 200|
