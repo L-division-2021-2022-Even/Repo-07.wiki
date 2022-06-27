@@ -31,6 +31,9 @@
 ### Sensing
 ![image](https://user-images.githubusercontent.com/105152886/175998213-0311c8d7-95a1-4b37-989f-a36608de9254.png)
 
+## Circuit Diagram
+![image](https://user-images.githubusercontent.com/105152886/176003334-a8a190fd-200e-4a9d-9307-6f00140555b4.png)
+
 
 # Bill of Materials
 | Sl.No. | Sub System | Material | Quantity | Cost |
