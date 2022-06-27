@@ -1,0 +1,49 @@
+# Virtual Implementation 
+
+## 3-D Design
+### Leg Base support
+![image](https://user-images.githubusercontent.com/105152886/175997598-f3f7f375-d54e-4253-a871-2f897fca8640.png)
+
+### Rod to Support the base
+![image](https://user-images.githubusercontent.com/105152886/175997740-da69928e-8bde-4749-b0e0-ae20e7652bd2.png)
+
+### The body holding the components 
+![image](https://user-images.githubusercontent.com/105152886/175997865-80a4dcfc-ca33-4937-b9d9-35413a54fa0a.png)
+
+### The body of the frog (from side)
+![image](https://user-images.githubusercontent.com/105152886/175997968-d3b94e9a-ea56-4559-a8e4-e8431a3f4d5b.png)
+
+
+## Flow-Charts
+### Jumping
+![image](https://user-images.githubusercontent.com/105152886/175998163-1eee45fa-c7d5-427f-91de-f53b5016990a.png)
+
+### Sensing
+![image](https://user-images.githubusercontent.com/105152886/175998213-0311c8d7-95a1-4b37-989f-a36608de9254.png)
+
+
+# Bill of Materials
+| Sl.No. | Sub System | Material | Quantity | Cost |
+|------|----------|--------|--------|----|
+|1| Control Ability|||
+||| Switch|1| 50|
+||| Motor Driver (L298H) |1|200|
+||| Servo Motor|1|250|
+||| IR sensor|1| 100|
+|||Speaker|1|200|
+||||
+|2| Hopping|||
+||| Gear DC motor (1 kg cm torque) |1| 200|
+||| Arduino Nano|1| 800|
+||||
+|3| Body|||
+||| Acrylic Sheet| 3 count of 15 cm, 1 count of 5-6cm| 500 |
+||| U shaped Metal rod | 1 | 50 | 
+||| Heavy Duty Rubber Band| 1 | 50|
+||||
+|4| Common requirements|||
+|||10mm Bolt and Nut|10|200|
+||| Washer| 10 | 200 |
+||| Single stranded wires| 2 meters| 30|
+||| Fevikwik | 2| 20|
+||||
