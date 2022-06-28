@@ -39,7 +39,9 @@
 ![image](https://user-images.githubusercontent.com/105152886/176187785-5d715c07-de11-4936-a562-4d157f7f777d.png)
 
 ### 3. Sensing
-![image](https://user-images.githubusercontent.com/105152886/176188496-bc47717c-1906-451e-99df-21ec1b199ce8.png)
+![image](https://user-images.githubusercontent.com/105152886/176189635-3c266fed-134c-4420-bdce-9c8a2848c900.png)
+
+#### Note: The arduino that is going to be used is **only** one. For the purpose of illustrating the different sub-systems, it has been shown that 3 of them have been used.
 
 ## Final Circuit diagram, which includes all the subsystems involved
 ![image](https://user-images.githubusercontent.com/105152886/176188830-4e43f093-965b-4994-a8dc-092042b21075.png)
