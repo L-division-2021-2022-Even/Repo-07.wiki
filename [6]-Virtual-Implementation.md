@@ -31,9 +31,18 @@
 ### Sensing
 ![image](https://user-images.githubusercontent.com/105152886/175998213-0311c8d7-95a1-4b37-989f-a36608de9254.png)
 
-## Circuit Diagram
-![image](https://user-images.githubusercontent.com/105152886/176003334-a8a190fd-200e-4a9d-9307-6f00140555b4.png)
+## **Circuit Diagrams**
+### 1. Jumping
+![image](https://user-images.githubusercontent.com/105152886/176189171-7a49de8c-6c13-4aea-805f-963950d18077.png)
 
+### 2. Croaking
+![image](https://user-images.githubusercontent.com/105152886/176187785-5d715c07-de11-4936-a562-4d157f7f777d.png)
+
+### 3. Sensing
+![image](https://user-images.githubusercontent.com/105152886/176188496-bc47717c-1906-451e-99df-21ec1b199ce8.png)
+
+## Final Circuit diagram, which includes all the subsystems involved
+![image](https://user-images.githubusercontent.com/105152886/176188830-4e43f093-965b-4994-a8dc-092042b21075.png)
 
 # Bill of Materials
 | Sl.No. | Sub System | Material | Quantity | Cost |
