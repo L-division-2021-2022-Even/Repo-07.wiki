@@ -57,8 +57,7 @@ Design of **one** Portable, Frog Robot which weights **less** than 1000 grams, a
 |2.| Robot should be controllable with the help of a Bluetooth Module|
 |3.| Robot should be able to detect objects and come to a stop|
 |4.| Robot should be able to croak like a frog|
-|5.| Robot should be able to rotate it's head|
-|6.| Robot should be equipped with a camera|
+|5.| Robot is preferred to be equipped with a camera|
 
 ### Problem Definition 1.3 (Based on the Functions)
 
