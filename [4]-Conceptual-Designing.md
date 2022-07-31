@@ -47,14 +47,14 @@
 #### Design 1
 <img src="https://user-images.githubusercontent.com/105152886/171063642-9c486fb4-9093-402e-9cfb-452307131f2e.jpg" width=700 height=700>
 
+
 #### Design 2
-<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=600 height=500>
-<img src="https://user-images.githubusercontent.com/105152886/171192767-a39aeed1-f055-4a2e-807e-3c57b7c9c84d.jpg" width=500 height=500>
-
-
+<img src="https://user-images.githubusercontent.com/105152886/171190522-f6662c54-34b7-4d3f-a722-bb5f0c830c08.jpg" width=700 height=650>
+<img src="https://user-images.githubusercontent.com/105152886/182027589-0e00d783-aa6f-4691-b752-810825f533ef.jpg" width=700 height=650>
 
 #### Design 3
-<img src="https://user-images.githubusercontent.com/105152886/171190522-f6662c54-34b7-4d3f-a722-bb5f0c830c08.jpg" width=700 height=650>
+<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=600 height=500>
+<img src="https://user-images.githubusercontent.com/105152886/171192767-a39aeed1-f055-4a2e-807e-3c57b7c9c84d.jpg" width=500 height=500>
 
 
 #### Design 4
