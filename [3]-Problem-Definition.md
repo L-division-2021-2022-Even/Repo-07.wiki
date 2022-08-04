@@ -65,4 +65,4 @@ Design of a Frog Robot which can hop like a frog, be controlled with the help of
 
 ## Final Problem Statement
 
-Designing of a Portable, Frog Robot for an educational purpose, which is built of Acrylic / ABS Filament, consists of 2 legs, and weighs less than 1000 grams. The robot is to be controlled preferably by Bluetooth. The robot should detect the objects, and come to a stop. It should also be able to croak like a frog. The volume of the Robot should not exceed 2250 cubic centimeters, is to be built in 30 days, and the overall cost is not supposed to exceed 5000 INR.
+Designing of a Portable, Frog Robot for an educational purpose, consists of 2 legs, and weighs less than 1000 grams. The robot is to be controlled preferably by Bluetooth. The robot should detect the objects, and come to a stop. It should also be able to croak like a frog. The volume of the Robot should not exceed 2250 cubic centimeters, is to be built in 30 days, and the overall cost is not supposed to exceed 5000 INR.
