@@ -1,27 +1,24 @@
 # Virtual Implementation 
 
 ## 3-D Modelling
-### 1) Leg Base support
-![image](https://user-images.githubusercontent.com/105152886/175997598-f3f7f375-d54e-4253-a871-2f897fca8640.png)
+### 1) Body to support all the components
+![image](https://user-images.githubusercontent.com/105152886/182920960-b6f59bc6-c612-4108-a2e6-49490960246c.png)
 
-### 2) Rod to Support the base
-![image](https://user-images.githubusercontent.com/105152886/175997740-da69928e-8bde-4749-b0e0-ae20e7652bd2.png)
 
-### 3) The body holding the components 
-![image](https://user-images.githubusercontent.com/105152886/175997865-80a4dcfc-ca33-4937-b9d9-35413a54fa0a.png)
+### 2) Hopping flaps
+![image](https://user-images.githubusercontent.com/105152886/182921672-2cf3ef1a-5978-4f37-90aa-89835ff0a838.png)
 
-### 4) The body of the frog (from side)
-![image](https://user-images.githubusercontent.com/105152886/175997968-d3b94e9a-ea56-4559-a8e4-e8431a3f4d5b.png)
 
 ## Final View
 ### 1) Side View
-![image](https://user-images.githubusercontent.com/105152886/176002024-f4c21ab2-38e2-4c99-8ca3-70fb30e8db71.png)
+![image](https://user-images.githubusercontent.com/105152886/182921748-a151ed9e-4e81-46c2-91e4-845ab05b03ca.png)
 
 ### 2) Above View
-![image](https://user-images.githubusercontent.com/105152886/176002169-e387974a-6995-4e93-a6a7-ce13e4d50a54.png)
+![image](https://user-images.githubusercontent.com/105152886/182921788-18b0e1c9-cf9f-416c-8991-78ff8cb18148.png)
 
 ### 3) Side View at 45
-![image](https://user-images.githubusercontent.com/105152886/176002270-37dcc9d0-9549-48ee-bb6a-d8e6aeecea59.png)
+![image](https://user-images.githubusercontent.com/105152886/182921826-ae583b56-a4d8-4405-8465-35b47ba3a491.png)
+
 
 
 ## Flow-Charts
