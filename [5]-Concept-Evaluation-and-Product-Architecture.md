@@ -76,8 +76,10 @@
 
 Now based on the PUGH chart, the evaluation leads us to select the **Design 2** as our course project. It is sleek, solid and also very practical in size as compared to a frog.
 
-<img src="https://user-images.githubusercontent.com/105152886/171077106-2e829a04-c5e2-49b0-9063-2a91f41c356c.png" width=600 height=500>
-<img src="https://user-images.githubusercontent.com/105152886/171192767-a39aeed1-f055-4a2e-807e-3c57b7c9c84d.jpg" width=500 height=500>
+<img src="https://user-images.githubusercontent.com/105152886/182918908-ec32fce5-7852-4b01-bcd3-cfff780243f8.png" width=500 height=300>
+<img src="https://user-images.githubusercontent.com/105152886/182919207-d5377ac1-2bc7-4790-af3c-1e0062925e0f.png" width=500 height=300>
+
+
 
 ### Great, but how does the Bot work?
 #### The mechanism of the robot is as follows:
