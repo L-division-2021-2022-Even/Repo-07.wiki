@@ -30,7 +30,8 @@
 
 ## **Circuit Diagrams**
 ### 1. Jumping
-![image](https://user-images.githubusercontent.com/105152886/176189171-7a49de8c-6c13-4aea-805f-963950d18077.png)
+![image](https://user-images.githubusercontent.com/105152886/183034579-15761665-ba1f-4692-97cc-30804f633b02.png)
+
 
 ### 2. Croaking
 ![image](https://user-images.githubusercontent.com/105152886/176187785-5d715c07-de11-4936-a562-4d157f7f777d.png)
@@ -41,7 +42,8 @@
 #### Note: The arduino that is going to be used is **only** one. For the purpose of illustrating the different sub-systems, it has been shown that 3 of them have been used.
 
 ## Final Circuit diagram, which includes all the subsystems involved
-![image](https://user-images.githubusercontent.com/105152886/176188830-4e43f093-965b-4994-a8dc-092042b21075.png)
+![image](https://user-images.githubusercontent.com/105152886/183034673-3aae1598-5a35-4d80-a53f-6add4c88ea6b.png)
+
 
 # Bill of Materials
 | Sl.No. | Sub System | Material | Quantity | Cost |
