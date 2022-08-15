@@ -64,7 +64,7 @@
 ||| Acrylic Glue | 50|
 ||||
 |4| Common requirements|||
-||5 mm Bolt and Nut|4|20|
+|||5 mm Bolt and Nut|4|20|
 ||| Single stranded wires| 2 meters| 30|
 ||| Fevikwik | 2| 20|
 ||| Batteries| 2| 70|
