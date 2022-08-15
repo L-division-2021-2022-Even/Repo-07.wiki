@@ -61,7 +61,7 @@
 |3| Body|||
 ||| Acrylic Sheet| 3 count of 15 cm, 1 count of 5-6cm| 500 |
 ||| PVC pipe | 1 | 100 | 
-||| Acrylic Glue | 50|
+||| Acrylic Glue | 1| 50|
 ||||
 |4| Common requirements|||
 |||5 mm Bolt and Nut|4|20|
